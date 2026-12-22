@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pavan Movies — discover Telugu, Hindi and English films, trailers and authorized viewing options.">
+<title>Pavan Movies | Discover Cinema</title>
+<style>
+:root{--bg:#090b10;--panel:#131722;--panel2:#1a2030;--text:#f5f6fa;--muted:#aab1c2;--accent:#e50924;--line:#283044}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+header{position:sticky;top:0;z-index:5;background:rgba(9,11,16,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1160px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-weight:900;font-size:22px;letter-spacing:.3px}.logo span{color:var(--accent)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:14px}nav a:hover{color:white}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}
+.hero{margin:28px auto 22px;min-height:300px;border:1px solid #34394a;border-radius:22px;padding:34px;display:flex;align-items:end;background:linear-gradient(90deg,rgba(5,7,12,.97),rgba(5,7,12,.68),rgba(5,7,12,.12)),radial-gradient(circle at 78% 25%,#7d2635 0,#352034 26%,#171d31 58%,#0c1019 100%);overflow:hidden}
+.hero-content{max-width:620px}.eyebrow{color:#ff7888;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:bold}
+h1{font-size:clamp(34px,6vw,58px);margin:10px 0;line-height:1.02}.hero p{color:#c5cad6;line-height:1.6;max-width:540px}
+.btn{display:inline-block;background:var(--accent);color:white;text-decoration:none;border:0;border-radius:9px;padding:11px 16px;font-weight:bold;cursor:pointer}.btn.secondary{background:#252c3b;border:1px solid #3a4358}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 14px}.section-head h2{font-size:21px;margin:0}.muted{color:var(--muted);font-size:13px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+input,select{background:var(--panel);border:1px solid var(--line);color:white;padding:12px;border-radius:9px;font-size:14px}input{flex:1;min-width:190px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .18s,border-color .18s}.card:hover{transform:translateY(-3px);border-color:#59647c}
+.poster{height:190px;display:flex;align-items:end;padding:14px;background:linear-gradient(145deg,#34435e,#171b29 60%,#6b2537);position:relative}
+.poster:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.55),transparent 65%)}
+.poster span{position:relative;z-index:1;font-size:20px;font-weight:900;text-shadow:0 2px 8px #000}
+.card:nth-child(3n+2) .poster{background:linear-gradient(145deg,#6b3b27,#1b1c2b 65%,#343f5d)}
+.card:nth-child(3n) .poster{background:linear-gradient(145deg,#24565b,#1a1b2b 65%,#6c3150)}
+.info{padding:13px}.info h3{font-size:16px;margin:0 0 7px}.meta{font-size:12px;color:var(--muted);margin-bottom:12px}.actions{display:flex;gap:8px;flex-wrap:wrap}.small{font-size:12px;padding:8px 10px}
+.notice{margin:26px 0;padding:17px 18px;background:#171b26;border:1px solid #343d51;border-left:4px solid #e7aa45;border-radius:10px;color:#d5d9e2;line-height:1.55;font-size:13px}
+footer{border-top:1px solid var(--line);margin-top:38px;padding:25px 0;color:var(--muted);font-size:13px}
+.empty{display:none;padding:30px;text-align:center;color:var(--muted);background:var(--panel);border-radius:12px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:270px}}
+@media(max-width:520px){nav{display:none}.hero{padding:24px;min-height:280px}.grid{gap:10px}.poster{height:150px}.info{padding:10px}.actions .btn{font-size:11px;padding:8px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">PAVAN <span>MOVIES</span></div><nav><a href="#home">Home</a><a href="#catalog">Movies</a><a href="#about">About</a></nav></div></header>
+<main class="wrap" id="home">
+<section class="hero"><div class="hero-content"><div class="eyebrow">Your cinema destination</div><h1>Stories worth<br>staying in for.</h1><p>Explore Telugu, Hindi and English cinema. Discover films, watch official trailers and find legitimate viewing options.</p><a class="btn" href="#catalog">Explore movies</a></div></section>
+<section id="catalog">
+<div class="section-head"><h2>Explore movies</h2><span class="muted" id="count">6 titles</span></div>
+<div class="controls"><input id="search" type="search" placeholder="Search movies..." aria-label="Search movies"><select id="language" aria-label="Filter by language"><option value="All">All languages</option><option>Telugu</option><option>Hindi</option><option>English</option></select></div>
+<div class="grid" id="grid">
+<article class="card" data-title="Add your Telugu film" data-language="Telugu"><div class="poster"><span>Telugu Cinema</span></div><div class="info"><h3>Add your Telugu film</h3><div class="meta">Telugu · Add year / genre</div><div class="actions"><a class="btn secondary small" href="https://www.youtube.com/results?search_query=official+Telugu+movie+trailer" target="_blank" rel="noopener">Find trailer</a><button class="btn small" onclick="alert('Add an authorized streaming or download URL in the site code before publishing.')">Legal access</button></div></div></article>
+<article class="card" data-title="Add your Hindi film" data-language="Hindi"><div class="poster"><span>Hindi Cinema</span></div><div class="info"><h3>Add your Hindi film</h3><div class="meta">Hindi · Add year / genre</div><div class="actions"><a class="btn secondary small" href="https://www.youtube.com/results?search_query=official+Hindi+movie+trailer" target="_blank" rel="noopener">Find trailer</a><button class="btn small" onclick="alert('Add an authorized streaming or download URL in the site code before publishing.')">Legal access</button></div></div></article>
+<article class="card" data-title="Add your English film" data-language="English"><div class="poster"><span>English Cinema</span></div><div class="info"><h3>Add your English film</h3><div class="meta">English · Add year / genre</div><div class="actions"><a class="btn secondary small" href="https://www.youtube.com/results?search_query=official+English+movie+trailer" target="_blank" rel="noopener">Find trailer</a><button class="btn small" onclick="alert('Add an authorized streaming or download URL in the site code before publishing.')">Legal access</button></div></div></article>
+<article class="card" data-title="Featured Telugu pick" data-language="Telugu"><div class="poster"><span>Featured Pick</span></div><div class="info"><h3>Featured Telugu pick</h3><div class="meta">Telugu · Replace with a licensed title</div><div class="actions"><a class="btn secondary small" href="https://www.youtube.com/results?search_query=Telugu+official+movie+trailer" target="_blank" rel="noopener">Find trailer</a><button class="btn small" onclick="alert('Add an authorized streaming or download URL in the site code before publishing.')">Legal access</button></div></div></article>
+<article class="card" data-title="Featured Hindi pick" data-language="Hindi"><div class="poster"><span>Featured Pick</span></div><div class="info"><h3>Featured Hindi pick</h3><div class="meta">Hindi · Replace with a licensed title</div><div class="actions"><a class="btn secondary small" href="https://www.youtube.com/results?search_query=Hindi+official+movie+trailer" target="_blank" rel="noopener">Find trailer</a><button class="btn small" onclick="alert('Add an authorized streaming or download URL in the site code before publishing.')">Legal access</button></div></div></article>
+<article class="card" data-title="Featured English pick" data-language="English"><div class="poster"><span>Featured Pick</span></div><div class="info"><h3>Featured English pick</h3><div class="meta">English · Replace with a licensed title</div><div class="actions"><a class="btn secondary small" href="https://www.youtube.com/results?search_query=English+official+movie+trailer" target="_blank" rel="noopener">Find trailer</a><button class="btn small" onclick="alert('Add an authorized streaming or download URL in the site code before publishing.')">Legal access</button></div></div></article>
+</div><div class="empty" id="empty">No matching movies. Try another search or language.</div>
+</section>
+<section class="notice" id="about"><strong>Copyright &amp; legal notice:</strong> Pavan Movies is a discovery-site template. Only add films, posters, trailers and download files that you own, are public domain, or are licensed to distribute. For other films, link to their official streaming or rental providers. Do not upload or link to pirated copies.</section>
+</main>
+<footer><div class="wrap">© 2026 Pavan Movies · Made for movie lovers · Use only authorized content.</div></footer>
+<script>
+const search=document.getElementById('search'), language=document.getElementById('language');
+function filter(){const q=search.value.toLowerCase(),lang=language.value;let shown=0;document.querySelectorAll('.card').forEach(card=>{const match=card.dataset.title.toLowerCase().includes(q)&& (lang==='All'||card.dataset.language===lang);card.style.display=match?'':'none';if(match)shown++});document.getElementById('count').textContent=shown+' titles';document.getElementById('empty').style.display=shown?'none':'block'}
+search.addEventListener('input',filter);language.addEventListener('change',filter);
+</script>
+</body></html>
