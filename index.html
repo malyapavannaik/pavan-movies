@@ -59,4 +59,22 @@ const search=document.getElementById('search'), language=document.getElementById
 function filter(){const q=search.value.toLowerCase(),lang=language.value;let shown=0;document.querySelectorAll('.card').forEach(card=>{const match=card.dataset.title.toLowerCase().includes(q)&& (lang==='All'||card.dataset.language===lang);card.style.display=match?'':'none';if(match)shown++});document.getElementById('count').textContent=shown+' titles';document.getElementById('empty').style.display=shown?'none':'block'}
 search.addEventListener('input',filter);language.addEventListener('change',filter);
 </script>
+<div class="movie-card">
+  <img
+    src="POSTER_IMAGE_URL"
+    alt="Pushpa 2 poster"
+  >
+
+  <h3>Pushpa 2: The Rule</h3>
+
+  <p>Telugu | Action</p>
+
+  <a
+    href="https://youtu.be/g3JUbgOHgdw"
+    target="_blank"
+    rel="noopener"
+  >
+    Watch Official Trailer
+  </a>
+</div>
 </body></html>
